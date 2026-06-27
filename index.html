@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masoumeh Hamid — Frontend Developer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-950 text-white">
+  <nav class="flex items-center justify-between px-8 py-5 border-b border-gray-800">
+  <span class="text-xl font-bold text-white">M<span class="text-blue-500">.</span>Hamid</span>
+  
+  <!-- Desktop Menu -->
+  <div class="hidden md:flex gap-8 text-gray-400">
+    <a href="#about" class="hover:text-white transition">About</a>
+    <a href="#projects" class="hover:text-white transition">Projects</a>
+    <a href="#contact" class="hover:text-white transition">Contact</a>
+  </div>
+
+  <a href="#contact" class="hidden md:block border border-blue-500 text-blue-500 px-5 py-2 rounded-lg hover:bg-blue-500 hover:text-white transition">
+    Hire Me
+  </a>
+
+  <!-- Mobile Hamburger -->
+  <button onclick="toggleMenu()" class="md:hidden text-white text-2xl">☰</button>
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobileMenu" class="hidden flex-col gap-4 p-6 border-b border-gray-800 text-gray-400">
+  <a href="#about" class="hover:text-white transition">About</a>
+  <a href="#projects" class="hover:text-white transition">Projects</a>
+  <a href="#contact" class="hover:text-white transition">Contact</a>
+  <a href="#contact" class="border border-blue-500 text-blue-500 px-5 py-2 rounded-lg text-center hover:bg-blue-500 hover:text-white transition">
+    Hire Me
+  </a>
+</div>
+
+<section id="about" class="flex flex-col items-center justify-center text-center px-6 py-32">
+  <p class="text-blue-500 uppercase tracking-widest text-sm font-bold mb-4">Frontend Developer</p>
+  <h1 class="text-6xl md:text-8xl font-black text-white mb-6">
+    Masoumeh <br>
+    <span class="text-blue-500">Hamid</span>
+  </h1>
+  <p class="text-gray-400 text-xl max-w-xl mb-10">
+    I build clean, fast, and beautiful websites for startups and businesses around the world.
+  </p>
+  <div class="flex flex-col md:flex-row gap-4">
+    <a href="#projects" class="bg-blue-600 text-white px-8 py-3 rounded-lg text-lg font-bold hover:bg-blue-700 transition">
+      See My Work
+    </a>
+    <a href="#contact" class="border border-gray-600 text-gray-300 px-8 py-3 rounded-lg text-lg hover:border-white hover:text-white transition">
+      Get In Touch
+    </a>
+  </div>
+</section>
+
+<section class="px-6 py-20 border-t border-gray-800">
+  <div class="max-w-4xl mx-auto">
+    
+    <p class="text-blue-500 uppercase tracking-widest text-sm font-bold text-center mb-2">What I Know</p>
+    <h2 class="text-4xl font-black text-white text-center mb-12">Skills</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+      <div class="p-6 border border-gray-800 rounded-xl hover:border-blue-500 transition">
+        <h3 class="text-blue-500 font-bold uppercase tracking-widest text-sm mb-4">Development</h3>
+        <ul class="text-gray-400 space-y-2">
+          <li>HTML & CSS</li>
+          <li>JavaScript</li>
+          <li>Tailwind CSS</li>
+          <li>Python</li>
+        </ul>
+      </div>
+
+      <div class="p-6 border border-gray-800 rounded-xl hover:border-blue-500 transition">
+        <h3 class="text-blue-500 font-bold uppercase tracking-widest text-sm mb-4">Networking & Security</h3>
+        <ul class="text-gray-400 space-y-2">
+          <li>Network+</li>
+          <li>Security+ (In Progress)</li>
+          <li>Cybersecurity Fundamentals</li>
+        </ul>
+      </div>
+
+      <div class="p-6 border border-gray-800 rounded-xl hover:border-blue-500 transition">
+        <h3 class="text-blue-500 font-bold uppercase tracking-widest text-sm mb-4">Languages</h3>
+        <ul class="text-gray-400 space-y-2">
+          <li>Persian — Native</li>
+          <li>Arabic — Fluent</li>
+          <li>English — Intermediate</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="px-6 py-20 border-t border-gray-800">
+  <div class="max-w-4xl mx-auto">
+    
+    <p class="text-blue-500 uppercase tracking-widest text-sm font-bold text-center mb-2">My Work</p>
+    <h2 class="text-4xl font-black text-white text-center mb-12">Projects</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+      <div class="border border-gray-800 rounded-xl overflow-hidden hover:border-blue-500 transition">
+        <div class="bg-blue-950 h-40 flex items-center justify-center">
+          <span class="text-4xl font-black text-blue-500">Taska</span>
+        </div>
+        <div class="p-6">
+          <h3 class="text-white font-bold text-lg mb-2">Taska</h3>
+          <p class="text-gray-400 text-sm mb-4">SaaS Landing Page — Task management platform for teams.</p>
+          <a href="https://masicoder.github.io/Taska/" target="_blank" class="text-blue-500 hover:text-blue-400 text-sm font-bold uppercase tracking-widest">
+            View Live →
+          </a>
+        </div>
+      </div>
+
+      <div class="border border-gray-800 rounded-xl overflow-hidden hover:border-blue-500 transition">
+        <div class="bg-gray-900 h-40 flex items-center justify-center">
+          <span class="text-4xl font-black text-white">Bl<span class="text-blue-500">uu</span></span>
+        </div>
+        <div class="p-6">
+          <h3 class="text-white font-bold text-lg mb-2">Bluu</h3>
+          <p class="text-gray-400 text-sm mb-4">Digital Marketing Agency — Modern agency landing page.</p>
+          <a href="https://masicoder.github.io/Bluu/" target="_blank" class="text-blue-500 hover:text-blue-400 text-sm font-bold uppercase tracking-widest">
+            View Live →
+          </a>
+        </div>
+      </div>
+
+      <div class="border border-gray-800 rounded-xl overflow-hidden hover:border-blue-500 transition">
+        <div class="bg-gray-950 h-40 flex items-center justify-center border-b border-gray-800">
+          <span class="text-4xl font-black text-white">Bluu<span class="text-yellow-700">fit</span></span>
+        </div>
+        <div class="p-6">
+          <h3 class="text-white font-bold text-lg mb-2">Bluufit</h3>
+          <p class="text-gray-400 text-sm mb-4">Fitness Gym — Premium gym website with mocha & black theme.</p>
+          <a href="https://masicoder.github.io/Bluufit/" target="_blank" class="text-blue-500 hover:text-blue-400 text-sm font-bold uppercase tracking-widest">
+            View Live →
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section id="contact" class="px-6 py-20 border-t border-gray-800">
+  <div class="max-w-2xl mx-auto text-center">
+    
+    <p class="text-blue-500 uppercase tracking-widest text-sm font-bold mb-2">Get In Touch</p>
+    <h2 class="text-4xl font-black text-white mb-6">Let's Work Together</h2>
+    <p class="text-gray-400 text-xl mb-10">
+      Have a project in mind? I'd love to hear about it.
+    </p>
+
+   <div class="flex flex-col md:flex-row gap-4 justify-center mb-12">
+  <a href="mailto:m3somhamid@gmail.com" class="bg-blue-600 text-white px-8 py-3 rounded-lg text-lg font-bold hover:bg-blue-700 transition">
+    Send Email
+  </a>
+  <a href="tel:+989372492659" class="border border-gray-600 text-gray-300 px-8 py-3 rounded-lg text-lg hover:border-white hover:text-white transition">
+    Call Me
+  </a>
+</div>
+
+  </div>
+</section>
+
+<footer class="px-6 py-8 border-t border-gray-800 text-center">
+  <span class="text-xl font-bold text-white">M<span class="text-blue-500">.</span>Hamid</span>
+  <p class="text-gray-500 mt-2">© 2026 Masoumeh Hamid. All rights reserved.</p>
+</footer>
+
+<script>
+  function toggleMenu() {
+    const menu = document.getElementById('mobileMenu');
+    menu.classList.toggle('hidden');
+    menu.classList.toggle('flex');
+  }
+</script>
+</body>
+</html>
